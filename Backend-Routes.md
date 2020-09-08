@@ -1,9 +1,9 @@
 # API Endpoints
 
-## users
+### users
 
-## session
+### session
 
-## events
+### events
 
-## csrf
+### csrf

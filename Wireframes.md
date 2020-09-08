@@ -1,1 +1,1 @@
-![](https://github.com/djwilki/EatUp/blob/master/EatUp.pdf)
+[link text](https://github.com/djwilki/EatUp/blob/master/EatUp.pdf "ALT TEXT")

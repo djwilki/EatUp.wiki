@@ -1,1 +1,1 @@
-[link text](https://github.com/djwilki/EatUp/blob/master/EatUp.pdf "ALT TEXT")
+[Wireframes](https://github.com/djwilki/EatUp/blob/master/EatUp.pdf "ALT TEXT")

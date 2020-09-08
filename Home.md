@@ -1,5 +1,7 @@
 
-Welcome to the Meetup Wiki!
+Welcome to the Eatup Wiki!
+
+Eatup is a website for people to organize hosted meal events for public or private outings
 
 Meetup Wiki
 

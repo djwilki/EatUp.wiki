@@ -1,7 +1,7 @@
 {*
     * auth {
-    *     id(pin): 1
-    *     email(pin):
+        * id(pin): 1
+        * email(pin):
     *     name(pin): "Luther"
     *     createdAt(pin): "2020-09-07T18:39:34.167Z"
     *     updatedAt(pin): "2020-09-07T18:39:34.167Z"

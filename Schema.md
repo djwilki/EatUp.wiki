@@ -1,1 +1,1 @@
-![](https://github.com/djwilki/EatUp/blob/master/drawSQL-export-2020-08-31_01_24.png)
+![](https://github.com/djwilki/EatUp/blob/master/database_schema.png)
